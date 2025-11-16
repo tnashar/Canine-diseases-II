@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Canine Viral Diseases II Infographic</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root {
+    --color-bg-light: #f8fafc;
+    --color-bg-white: #ffffff;
+    --color-accent-blue: #4c6ef5;
+    --color-accent-green: #2ca58d;
+    --color-accent-orange: #f59f29;
+    --color-dark-text: #1e293b;
+    --color-medium-text: #475569;
+    --color-soft-grey: #e2e8f0;
+}
+* { box-sizing: border-box; margin:0; padding:0; font-family:'Lato',sans-serif; scroll-behavior: smooth;}
+body { background-color: var(--color-bg-light); color: var(--color-dark-text); line-height:1.6; }
+.infographic-container { max-width:900px; margin:40px auto; background-color: var(--color-bg-white); border-radius:12px; box-shadow:0 15px 30px rgba(0,0,0,0.08); padding:40px; }
+h1 { font-family:'Poppins',sans-serif; font-size:3rem; font-weight:700; color:var(--color-accent-blue); text-align:center; margin-bottom:10px; }
+.subtitle { font-size:1.4rem; color: var(--color-medium-text); text-align:center; margin-bottom:30px; }
+.accordion { background-color: var(--color-bg-white); color: var(--color-dark-text); cursor:pointer; padding:20px; width:100%; border:none; text-align:left; outline:none; font-size:1.3rem; transition:0.3s; border-radius:8px; margin-bottom:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+.accordion:hover { background-color: #f0f4ff; }
+.active, .accordion:hover { background-color:#f0f4ff; }
+.panel { padding:0 20px; display:none; background-color: var(--color-bg-light); overflow:hidden; border-radius:0 0 8px 8px; margin-bottom:20px; }
+.panel ul { list-style:none; padding-left:0; margin-top:15px; }
+.panel li { padding-left:25px; position:relative; margin-bottom:10px; font-size:1.05rem; }
+.panel li::before { content:'\f111'; font-family:"Font Awesome 6 Free"; font-weight:900; position:absolute; left:0; top:3px; font-size:0.7rem; color:var(--color-accent-blue); }
+.presenter-footer { text-align:center; margin-top:50px; padding-top:20px; border-top:1px dashed var(--color-soft-grey); font-size:1rem; color: var(--color-medium-text); }
+</style>
+</head>
+<body>
+
+<div class="infographic-container">
+<h1>CANINE VIRAL DISEASES II</h1>
+<p class="subtitle">Concise Veterinary Insights | Toufic Nashar, DVM, PhD</p>
+
+<button class="accordion"><i class="fa-solid fa-dog"></i> Canine Distemper Virus (CDV)</button>
+<div class="panel" style="background-color: #e3e9ff;">
+  <ul>
+    <li><strong>Transmission:</strong> Highly contagious via aerosols</li>
+    <li><strong>Pathogenesis:</strong> Infects lymphocytes, macrophages, dendritic cells; causes immunosuppression & CNS demyelination</li>
+    <li><strong>Diagnosis:</strong> Acidophilic inclusion bodies; PCR for viral load</li>
+    <li><strong>Clinical Features:</strong> 50% Subclinical, CNS signs: Seizures/Paresis, Hardpad Disease: Hyperkeratosis</li>
+    <li><strong>Prevention:</strong> MLV / Canarypox vaccine</li>
+  </ul>
+</div>
+
+<button class="accordion"><i class="fa-solid fa-baby"></i> Canine Herpes Virus (CHP)</button>
+<div class="panel" style="background-color: #d0f0ea;">
+  <ul>
+    <li>Mild in adults, severe in neonates</li>
+    <li>Transmission: Vertical from dam, horizontal from other dogs</li>
+    <li>Lifelong latency in neuronal tissue</li>
+    <li>Mortality in pups &lt;4 weeks: 100%</li>
+    <li>Vascular damage: hemorrhages & necrosis; characteristic "Turkey Egg" kidney postmortem</li>
+  </ul>
+</div>
+
+<button class="accordion"><i class="fa-solid fa-lungs"></i> CIRDC (Kennel Cough)</button>
+<div class="panel" style="background-color: #fff4e1;">
+  <ul>
+    <li>Highly contagious multi-agent respiratory complex</li>
+    <li>Primary viral agents: CPiV-5, CAV-2, CDV</li>
+    <li>Primary bacterial agent: Bordetella bronchiseptica</li>
+    <li>Vaccine: Intranasal combo (Bordetella/CPiV/CAV-2)</li>
+    <li>Clinical course: Usually mild, severe bronchopneumonia in immunosuppressed or juvenile dogs</li>
+  </ul>
+</div>
+
+<div class="presenter-footer">
+Infographic created from lecture material by Toufic Nashar, DVM, PhD.
+</div>
+</div>
+
+<script>
+var acc = document.getElementsByClassName("accordion");
+for (var i = 0; i < acc.length; i++) {
+  acc[i].addEventListener("click", function() {
+    this.classList.toggle("active");
+    var panel = this.nextElementSibling;
+    panel.style.display = (panel.style.display === "block") ? "none" : "block";
+  });
+}
+</script>
+
+</body>
+</html>
